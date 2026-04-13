@@ -6,7 +6,6 @@ public class FatController {
 
 	public int fatorial(int valor) {
 		Pilha p = new Pilha();
-		int val = valor;
 		int resultado = 1; // Resultado acumulará os resultados
 		// Abraçamos o uso da pilha com o try-catch para o Java parar de chorar
         try {
